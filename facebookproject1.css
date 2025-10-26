@@ -1,0 +1,157 @@
+body{
+    background-color: white;
+    margin: 0;
+    text-align: center;
+}
+#header{
+    background-color: lightblue;
+    flex: auto;
+    margin: 10px;
+    align-content: center;
+    border-radius: 5px;
+}
+#nav{
+    background-color:lightpink;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+.midsection{
+    display: flex;
+}
+#section1{
+    background-color: #555;
+    margin: 10px;
+    align-content: center;
+    border-radius: 5px;
+    width: 20%;
+}
+#header1{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#nav1{
+    background-color: #999;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 10px;
+    height: 400px;
+    text-align: left;
+}
+
+#footer1{
+    background-color: #999;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px; 
+}
+#section2{
+    background-color: #555;
+    margin: 10px;
+    align-content: center;
+    border-radius: 5px;
+    width: 80%;
+}
+#header2{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#article1{
+    background-color: rgb(87, 117, 107);
+    margin: 10px;
+    border-radius: 5px;
+    align-content: center;
+}
+#header3{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#p1{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#p2{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#footer2{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#article2{
+    background-color: rgb(87, 117, 107);
+    margin: 10px;
+    border-radius: 5px;
+    align-content: center;
+}
+#header4{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#aside1{
+    display: flex;
+}
+#p3{
+    background-color: #999;
+    border-radius: 5px;
+    text-align: left;
+    margin: 10px;
+    padding: 10px;
+    height: 120px;
+    width: 70%;
+}
+#aside{
+    background-color: #030303;
+    border-radius: 5px;
+    text-align: left;
+    color: chocolate;
+    margin: 10px;
+    padding: 10px;
+    height: 120px;
+    width: 30%;
+
+}
+#footer3{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#footer4{
+    background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
+#footer5{
+     background-color: #999;
+    border-radius: 5px;
+    flex: auto;
+    margin: 10px;
+    padding: 10px;
+}
